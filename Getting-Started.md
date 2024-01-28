@@ -22,6 +22,7 @@ Running `pyupgrader -p absolute/path/to/project-folder` will create a hash datab
 
 ### Uploading
 After creating a hash database and configuring the _config.yaml_ file, you may now upload your project to your repository.
+
 _Note that you will have to follow this process every time you wish to update your program_
 
 
