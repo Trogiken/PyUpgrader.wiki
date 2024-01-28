@@ -10,6 +10,18 @@ Install a specific version run `pip install pyupgrader==x.x.x`
 Before we can start using PyUpgrader, we first have to use its CLI to prepare the project folder.
 Running `pyupgrader -p absolute/path/to/project-folder` will create a hash database as well as a config.yaml file in a separate folder called _.pyupgrader._ You may also use the `-h` flag for a list of the many options available for a more granular hash database.
 
+### Config.yaml
+`cleanup`: Whether or not the folder that contains the downloaded files should be deleted after the update is complete.  
+`description`: A short description of the version of the application. This can be retrieved client side to display information.  
+`hash_db`: Do **NOT** modify this attribute. This is used internally to find the hash database dynamically.  
+`required_only`: Should the update process download and update only the changed files or should it reinstall everything. Note that if this is _true_ and there are no changes, [NoUpdateError](https://github.com/Trogiken/PyUpgrader/blob/0ee0ab8a69f953b6acc9252f2f918dcb52465b46/pyupgrader/update.py#L29) will be raised.  
+`startup_path`: The relative path from the project folder to the module that you wish to run after an update is complete.  
+`version`: Using the _packing.version_ module, is the current version of the project.
+
+### Uploading
+After creating a hash database and configuring the _config.yaml_ file, you may now upload your project to your repository.
+
+
 ## Importing
 ```python
 import pyupgrader
