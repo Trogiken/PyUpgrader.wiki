@@ -1,4 +1,3 @@
-# Release Notes
 Release notes for PyUpgrader. Each release note will tell you what's new in each version. Click [here](https://github.com/Trogiken/PyUpgrader/releases) to see the github release page.
 
 # Pre-1.0
