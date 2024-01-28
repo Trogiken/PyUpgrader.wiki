@@ -56,4 +56,7 @@ if __name__ == '__main__':
     
     sys.exit()
 ```
+
+If a update has been detected, the program calls UpdateManager.update(), after downloading the necissary files, this returns the file path of a _lock file_ used to tell the internal update process when to begin updating files. `sys.exit()` should be called immediately after this lock file is removed.
+
 _Make sure you never use PyUpgrader globally in your modules. ie. Use functions or `if __name__ == '__main__'` as shown above._
