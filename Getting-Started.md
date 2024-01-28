@@ -8,6 +8,8 @@ Install a specific version run `pip install pyupgrader==x.x.x`
 
 ## Setting Up
 Before we can start using PyUpgrader, we first have to use its CLI to prepare the project folder.
+
+### CLI Usage
 Running `pyupgrader -p absolute/path/to/project-folder` will create a hash database as well as a config.yaml file in a separate folder called _.pyupgrader._ You may also use the `-h` flag for a list of the many options available for a more granular hash database.
 
 ### Config.yaml
@@ -20,6 +22,7 @@ Running `pyupgrader -p absolute/path/to/project-folder` will create a hash datab
 
 ### Uploading
 After creating a hash database and configuring the _config.yaml_ file, you may now upload your project to your repository.
+_Note that you will have to follow this process every time you wish to update your program_
 
 
 ## Importing
