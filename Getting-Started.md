@@ -38,4 +38,22 @@ update_manager = pyupgrader.UpdateManager(pyupgrader_url, local_project_path)
 ```
 
 ## Usage
-Expanding on [Importing](#Importing), we will make a simple program that 
+Expanding on [Importing](#Importing), the following program checks if there is an update, if one is found it will initiate the update process.
+```python
+import sys
+
+if __name__ == '__main__':
+    update_check = update_manager.check_update()
+    if update_check.get('has_update'):
+        local_version = update_check.get('local_version')
+        web_version = update_check.get('web_version')
+
+        print(f"{local_version} -> {web_version}")
+        lock_file = update_manager.update()
+    
+    if os.path.exists(lock_file):
+        os.remove(lock_file)
+    
+    sys.exit()
+```
+_Make sure you never use PyUpgrader globally in your modules. ie. Use functions or `if __name__ == '__main__'` as shown above._
