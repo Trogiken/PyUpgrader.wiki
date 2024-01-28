@@ -1,4 +1,4 @@
-Common information for getting this library setup.
+Common information for getting this library setup. This is by no means the only way of using the library, see the other pages for more information on the features you have access to.
 
 ## Installation
 Be sure that this library is in some way installed on client machines to function properly.
