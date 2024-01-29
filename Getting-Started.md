@@ -3,7 +3,7 @@ Common information for getting this library setup. This is by no means the only 
 ## Installation
 Be sure that this library is in some way installed on client machines to function properly.
 
-Install the latest version run `pip install pyupgrader`.  
+Install the latest version run `pip install pyupgrader`  
 Install a specific version run `pip install pyupgrader==x.x.x`
 
 ## Setting Up
