@@ -40,8 +40,6 @@ update_manager = pyupgrader.UpdateManager(pyupgrader_url, local_project_path)
 ## Usage
 Expanding on [Importing](#Importing), the following program checks if there is an update, if one is found it will initiate the update process.
 ```python
-import sys
-
 if __name__ == '__main__':
     update_check = update_manager.check_update()
     if update_check.get('has_update'):
