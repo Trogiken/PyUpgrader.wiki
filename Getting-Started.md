@@ -49,12 +49,10 @@ if __name__ == '__main__':
         web_version = update_check.get('web_version')
 
         print(f"{local_version} -> {web_version}")
-        lock_file = update_manager.update()
+        actions_file = update_manager.prepare_update()
     
-    if os.path.exists(lock_file):
-        os.remove(lock_file)
-    
-    sys.exit()
+    if os.path.exists(actions_file):
+        update_manager.update(actions_file)
 ```
 
 If a update has been detected, the program calls UpdateManager.update(), after downloading the necissary files, this returns the file path of a _lock file_ used to tell the internal update process when to begin updating files. `sys.exit()` should be called immediately after this lock file is removed.
