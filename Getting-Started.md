@@ -55,6 +55,6 @@ if __name__ == '__main__':
         update_manager.update(actions_file)
 ```
 
-If a update has been detected, the program calls UpdateManager.update(), after downloading the necissary files, this returns the file path of a _lock file_ used to tell the internal update process when to begin updating files. `sys.exit()` should be called immediately after this lock file is removed.
+If a update has been detected, the program calls `UpdateManager.prepare_update()`, after downloading the necessary files, this returns the file path of a _actions file_ used to tell the internal update process what and how to update. If this actions file has been created `UpdateManager.update()` is called. This function will start the internal process and immediately close the application.
 
 _Make sure you never use PyUpgrader globally in your modules. ie. Use functions or `if __name__ == '__main__'` as shown above._
