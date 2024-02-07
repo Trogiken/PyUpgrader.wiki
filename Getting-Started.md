@@ -15,7 +15,7 @@ Running `pyupgrader -p absolute/path/to/project-folder` will create a hash datab
 ### Config.yaml
 `cleanup`: Whether or not the folder that contains the downloaded files should be deleted after the update is complete.  
 `description`: A short description of the version of the application. This can be retrieved client side to display information.  
-`hash_db`: Do **NOT** modify this attribute. This is used internally to find the hash database dynamically.  
+`hash_db`: Used internally to find the hash database dynamically. This should match the name of your hash database.  
 `required_only`: Should the update process download and update only the changed files or should it reinstall everything. Note that if this is _true_ and there are no changes, [NoUpdateError](https://github.com/Trogiken/PyUpgrader/blob/ef0e36e6495bc3fc9bbf9b36d42947a10a9267c1/pyupgrader/update.py#L24) will be raised.  
 `startup_path`: The relative path from the project folder to the module that you wish to run after an update is complete.  
 `version`: Using the _packing.version_ module, is the current version of the project.
