@@ -1,12 +1,12 @@
 Common information for getting this library setup. This is by no means the only way of using the library, see the other pages for more information on the features you have access to.
 
-## Installation
+# Installation
 Be sure that this library is in some way installed on client machines to function properly.
 
 Install the latest version run `pip install pyupgrader`  
 Install a specific version run `pip install pyupgrader==x.x.x`
 
-## Setting Up
+# Setting Up
 Before we can start using PyUpgrader, we first have to use its CLI to prepare the project folder.
 
 ### CLI Usage
@@ -26,7 +26,7 @@ After creating a hash database and configuring the _config.yaml_ file, you may n
 _Note that you will have to follow this process every time you wish to update your program_
 
 
-## Importing
+# Importing
 ```python
 import pyupgrader
 import os
@@ -37,7 +37,7 @@ local_project_path = os.path.dirname(__file__)  # Assuming the entry point modul
 update_manager = pyupgrader.UpdateManager(pyupgrader_url, local_project_path)
 ```
 
-## Usage
+# Usage
 Expanding on [Importing](#Importing), the following program checks if there is an update, if one is found it will initiate the update process.
 ```python
 if __name__ == '__main__':
