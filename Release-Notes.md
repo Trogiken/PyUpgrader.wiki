@@ -8,6 +8,7 @@ Versions before the main release of the library
 ## Beta 2
 
 ## Beta 1
+* [2.3.11b1](https://github.com/Trogiken/PyUpgrader/releases/tag/v2.3.11-beta.1)
 * [2.1.9b1](https://github.com/Trogiken/PyUpgrader/releases/tag/v2.1.9-beta.1)
 * [2.1.8b1](https://github.com/Trogiken/PyUpgrader/releases/tag/v2.1.8-beta.1)
 * [1.1.8b1](https://github.com/Trogiken/PyUpgrader/releases/tag/v1.1.8-beta.1)
