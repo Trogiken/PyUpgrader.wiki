@@ -3,7 +3,7 @@ Welcome to the PyUpgrader wiki!
 # What is PyUpgrader?
 PyUpgrader is a Python library that is designed to help developers update their applications to a newer version across their userbase. It simplifies the routine of checking what files have changed and carries out the update process automatically.
 
-### Why it was built
+# Why was it built?
 While creating applications for a small group of people, the problem of keeping these applications up-to-date was a constant struggle. The managing and communication of when and where updates were released, the explanation of how to download and run files, PyUpgrader was meant to fix all of this.
 
 # What does it do?
