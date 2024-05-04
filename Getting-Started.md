@@ -31,7 +31,7 @@ _Note that you will have to follow this process every time you wish to update yo
 import pyupgrader
 import os
 
-pyupgrader_url = r"https://raw.githubusercontent.com/{Owner}/{Repo}/{Branch}/{path/to/.pyupgrader}"  # Replace with your info inside the {}
+pyupgrader_url = r"https://raw.githubusercontent.com/{Owner}/{Repo}/{Branch}/{path/to/.pyupgrader}/"  # Replace with your info inside the {}
 local_project_path = os.path.dirname(__file__)  # Assuming the entry point module is in the upper most directory
 
 update_manager = pyupgrader.UpdateManager(pyupgrader_url, local_project_path)
